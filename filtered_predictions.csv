@@ -1,0 +1,52 @@
+Entity Name,Value,Confidence,text,SimilarityScore,Decision
+Vessel,CLARKE QUAY ,1.0,Vessel | CLARKE QUAY ,0.795954555273056,Retain
+Vessel,CLEMENTINE MAERSK ,1.0,Vessel | CLEMENTINE MAERSK ,0.9124754071235657,Retain
+Vessel,CLIFFORD MAERSK ,1.0,Vessel | CLIFFORD MAERSK ,0.8128505349159241,Retain
+Vessel,CLIPPER FAITH ,1.0,Vessel | CLIPPER FAITH ,0.6461099833250046,Reject
+Vessel,CLIPPER FLAMINGO ,1.0,Vessel | CLIPPER FLAMINGO ,0.6932149529457092,Reject
+Vessel,CLIPPER GLORY ,1.0,Vessel | CLIPPER GLORY ,0.7314275652170181,Retain
+Vessel,CMA CGM CHENNAI ,1.0,Vessel | CMA CGM CHENNAI ,0.8173944056034088,Retain
+Vessel,CMA CGM CHILE ,1.0,Vessel | CMA CGM CHILE ,0.8301095962524414,Retain
+Vessel,COMMO JC JIMENES ,1.0,Vessel | COMMO JC JIMENES ,0.7669467628002167,Retain
+Vessel,COMMODORE ,1.0,Vessel | COMMODORE ,0.8702296614646912,Retain
+Vessel,COMMODORE CLIPPER ,1.0,Vessel | COMMODORE CLIPPER ,0.7059648931026459,Retain
+Vessel,CONRAD ,1.0,Vessel | CONRAD ,0.8277521729469299,Retain
+Vessel,CONTI AGULHAS ,1.0,Vessel | CONTI AGULHAS ,0.818540632724762,Retain
+Country,Liberia,1.0,Country | Liberia,0.9820890724658966,Retain
+Country,Denmark,1.0,Country | Denmark,0.7084762305021286,Retain
+Country,Belize,1.0,Country | Belize,0.7935000061988831,Retain
+Country,Bahamas,1.0,Country | Bahamas,0.8724190592765808,Retain
+Country,Singapore,1.0,Country | Singapore,0.7279777675867081,Retain
+Country,Luxembourg,1.0,Country | Luxembourg,0.6432895809412003,Reject
+Country,Hong Kong SAR China,1.0,Country | Hong Kong SAR China,0.6099108159542084,Reject
+Country,Malta,1.0,Country | Malta,0.7677424550056458,Retain
+Country,Marshall Islands,1.0,Country | Marshall Islands,0.7604405879974365,Retain
+Country,Greece,1.0,Country | Greece,0.7694104611873627,Retain
+Country,United Kingdom,1.0,Country | United Kingdom,0.6532251089811325,Reject
+Country,Panama,1.0,Country | Panama,0.8078416883945465,Retain
+Country,Cyprus,1.0,Country | Cyprus,0.6734165698289871,Reject
+Company ,ZEABORN Crew Management GmbH & Cie. KG ,1.0,Company  | ZEABORN Crew Management GmbH & Cie. KG ,0.6734511703252792,Reject
+Company ,MAERSK A\S ,1.0,Company  | MAERSK A\S ,0.7555520534515381,Retain
+Company ,DOCKENDALE SHIPPING CO LTD ,1.0,Company  | DOCKENDALE SHIPPING CO LTD ,0.8276962637901306,Retain
+Company ,Wallem Shipmanagement Ltd ,1.0,Company  | Wallem Shipmanagement Ltd ,0.8911751210689545,Retain
+Company ,Seaspan Ship Management LTD ,1.0,Company  | Seaspan Ship Management LTD ,0.9307833313941956,Retain
+Company ,RICKMERS REEDEREI GMBH & CIE ,1.0,Company  | RICKMERS REEDEREI GMBH & CIE ,0.5918529331684113,Reject
+Company ,Oceanbulk Container MANAGEMENT S.A. ,1.0,Company  | Oceanbulk Container MANAGEMENT S.A. ,0.7133915573358536,Retain
+Company ,DIANA SHIPPING AG S.A. ,1.0,Company  | DIANA SHIPPING AG S.A. ,0.8078983724117279,Retain
+Company ,Allseas Marine S.A. ,1.0,Company  | Allseas Marine S.A. ,0.7972105741500854,Retain
+Company ,SIRIUS SHIPMANAGEMENT GMBH ,1.0,Company  | SIRIUS SHIPMANAGEMENT GMBH ,0.7759381532669067,Retain
+Company ,WORLD SHIPPING MANAGEMENT ,1.0,Company  | WORLD SHIPPING MANAGEMENT ,0.8275794684886932,Retain
+Company ,Johann M. K. Blumenthal GmbH & Co. KG ,1.0,Company  | Johann M. K. Blumenthal GmbH & Co. KG ,0.5,Reject
+Company ,TSAKOS SHIPPING & TRADING S.A. ,1.0,Company  | TSAKOS SHIPPING & TRADING S.A. ,0.8804161250591278,Retain
+Company ,CONDOR MARINE SERVICES LIMITED ,1.0,Company  | CONDOR MARINE SERVICES LIMITED ,0.7009502500295639,Retain
+Company ,STARBULK S.A. ,1.0,Company  | STARBULK S.A. ,0.5443692393600941,Reject
+Company ,NSB NIEDERELBE SCHIFFAHRTSGESELLSCH ,1.0,Company  | NSB NIEDERELBE SCHIFFAHRTSGESELLSCH ,0.5716952905058861,Reject
+Company ,SWIRE PACIFIC SHIP MANAGEMENT LTD ,1.0,Company  | SWIRE PACIFIC SHIP MANAGEMENT LTD ,0.8950855433940887,Retain
+Company ,NEW HORIZON SHIPMANAGEMENT S.A. ,1.0,Company  | NEW HORIZON SHIPMANAGEMENT S.A. ,0.7668009400367737,Retain
+Company ,CAMPBELL CRUISE & YACHT MGMT ,1.0,Company  | CAMPBELL CRUISE & YACHT MGMT ,0.6500527560710907,Reject
+Company ,Pacific International Lines ,1.0,Company  | Pacific International Lines ,0.7327591925859451,Retain
+Vessel,DOCKENDALE SHIPPING CO LTD ,0.4,Vessel | DOCKENDALE SHIPPING CO LTD ,0.6377318620681762,Reject
+Vessel,Wallem Shipmanagement Ltd ,0.4,Vessel | Wallem Shipmanagement Ltd ,0.7,Retain
+Vessel,Seaspan Ship Management LTD ,0.4,Vessel | Seaspan Ship Management LTD ,0.6433809518814086,Reject
+Vessel,RICKMERS REEDEREI GMBH & CIE ,0.4,Vessel | RICKMERS REEDEREI GMBH & CIE ,0.5703500032424926,Reject
+Vessel,Oceanbulk Container MANAGEMENT S.A. ,0.4,Vessel | Oceanbulk Container MANAGEMENT S.A. ,0.4215065509080887,Reject
